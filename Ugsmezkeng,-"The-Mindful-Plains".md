@@ -1,0 +1,1 @@
+Ugsmezkeng is the largest plains region on the landmass of . It is located in the eastern region of the island. It stretches from the Norther Frozen Region south across the region.
